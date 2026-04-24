@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🔥 BOTONES */
+.btn-primary {
+    @apply bg-brand-primary text-white px-4 py-2 rounded-full hover:bg-orange-600 transition;
+}
+
+.btn-danger {
+    @apply bg-red-600 text-white px-4 py-2 rounded-full hover:bg-red-700 transition;
+}
+
+/* 🔥 TARJETAS */
+.card {
+    @apply bg-white rounded-2xl shadow-md hover:shadow-2xl transition;
+}
+
+/* 🔥 TITULOS */
+.title-main {
+    @apply text-4xl font-extrabold text-gray-900;
+}
+
+button {
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
